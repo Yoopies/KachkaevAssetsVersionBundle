@@ -10,7 +10,7 @@ The bundle can read and write the ``assets_version`` parameter in any ``*.yml`` 
 console. The original file formatting is carefully preserved, so you won’t lose your comments or empty
 lines between the groups of parameters, if there are any.
 
-**Requirements:** PHP >= 8.2, Symfony 5.4 or 6.x.
+**Requirements:** PHP >= 8.2, Symfony 5.4, 6.x or 7.x.
 
 Imagine the configuration of your project looks the following way:
 
