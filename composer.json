@@ -1,7 +1,7 @@
 {
 	"name" : "grizzlylab/assets-version-bundle",
 	"type" : "symfony-bundle",
-	"description" : "Automates the process of updating assets version in Symfony 5.4 and 6.x projects still using parameters.yml",
+	"description" : "Automates the process of updating assets version in Symfony 6.4 and 7.x projects still using parameters.yml",
 	"keywords" : [
 		"assets",
 		"version",
@@ -28,18 +28,18 @@
 		}
 	],
 	"require" : {
-		"php" : ">=8.2",
-		"symfony/config" : "^5.4|^6.0|^7.0",
-		"symfony/console" : "^5.4|^6.0|^7.0",
-		"symfony/dependency-injection" : "^5.4|^6.0|^7.0",
-		"symfony/framework-bundle" : "^5.4|^6.0|^7.0",
-		"symfony/http-foundation" : "^5.4|^6.0|^7.0",
-		"symfony/http-kernel" : "^5.4|^6.0|^7.0",
-		"symfony/yaml" : "^5.4|^6.0|^7.0"
+		"php" : "^8.4",
+		"symfony/config" : "^6.4|^7.0",
+		"symfony/console" : "^6.4|^7.0",
+		"symfony/dependency-injection" : "^6.4|^7.0",
+		"symfony/framework-bundle" : "^6.4|^7.0",
+		"symfony/http-foundation" : "^6.4|^7.0",
+		"symfony/http-kernel" : "^6.4|^7.0",
+		"symfony/yaml" : "^6.4|^7.0"
 	},
 	"require-dev" : {
-		"symfony/filesystem" : "^5.4|^6.0|^7.0",
-		"symfony/finder" : "^5.4|^6.0|^7.0",
+		"symfony/filesystem" : "^6.4|^7.0",
+		"symfony/finder" : "^6.4|^7.0",
 		"phpunit/phpunit": "^9.6"
 	},
     "scripts": {
